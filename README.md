@@ -66,4 +66,4 @@ Turning Ideas Into Impact. 🚀
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,django,html,css,git,github,sklearn" />
-</p>
+</p>   
