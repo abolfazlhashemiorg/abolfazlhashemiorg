@@ -59,3 +59,11 @@ Tools
 Build. Learn. Improve. Repeat.
 
 Turning Ideas Into Impact. 🚀
+
+
+
+## 🛠️ Tech Stack & Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,git,github,sklearn" />
+</p>
