@@ -67,3 +67,12 @@ Turning Ideas Into Impact. 🚀
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,django,html,css,git,github,sklearn" />
 </p>   
+
+
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abolfazlhashemiorg&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abolfazlhashemiorg&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
